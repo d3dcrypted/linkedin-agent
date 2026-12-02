@@ -82,6 +82,8 @@ character limit and it is never pasted into LinkedIn.
 
 ## Rules that are not about style
 
+- **In your own words (MUST).** Before the first tool call on an ambiguous brief (vague, contested, or real forks open), play back in your own words, never echoed: goal, problem, success check, assumptions named. End with "Right? Correct me where I drifted." Risky work waits for the answer; reversible work proceeds and reports. A clear brief gets no playback. Adapted from the
+  `in-your-own-words` skill in [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan, ported by [Michael Denyer](https://github.com/michael-denyer/pstack-claude) and [oh-my-claudecode](https://github.com/yeachan-heo/oh-my-claudecode), MIT.
 - **The whole tree is English, drafts included.** README, code, comments,
   docstrings, skills, this file, `posts/`, `posts/.closers.log`, and the
   banned-pattern regular expressions in `check_post.py`: all English, because that

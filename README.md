@@ -178,7 +178,8 @@ in this file. Mistakes are the author's.
 
 Original work here is MIT. One third-party skill is required but not
 redistributed, and one rule list is derived from a public catalogue. Details in
-[DECISIONS.md](DECISIONS.md) section 15.
+[DECISIONS.md](DECISIONS.md) section 15. The "in your own words" rule in
+AGENTS.md is adapted from the `in-your-own-words` skill in [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan, ported by [Michael Denyer](https://github.com/michael-denyer/pstack-claude) and [oh-my-claudecode](https://github.com/yeachan-heo/oh-my-claudecode), MIT.
 
 ## License
 
